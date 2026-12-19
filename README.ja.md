@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/shawn-craft-works.png" width="370" alt="SHAWN CRAFT WORKS"></p>
+![EF-12 Tools](ef12-tools-banner.png)
 
 # EF-12 Tools 日本語ガイド
 
